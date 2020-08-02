@@ -9,7 +9,7 @@ The Gods also allow the player to research powerful unique technologies that sca
 
 The Temples also functions as a drop off point for resources gathered by the players villagers, if the god worshiped, is one focused on economics.
 
-# Temple Defenses
+### Temple Defenses
 The Temples aren't completely defenseless on their own, having a couple of ways that they can defend them self, depending on actions done by the player or other gods worshiped. 
 
 First of, they allow Archers to garrison and shot from within. Temples to Major gods allow 12 archers, whereas Temples to Minor gods allows 8 archers. Archers garrisoned within benefit from their ordinary upgrades, but are safe from retaliation, as they are stationed within the temples walls. If archers garrisoned within have special attacks, they will use them, with a slightly increased cooldown, to compensate for that fact that they can do so without risk.
