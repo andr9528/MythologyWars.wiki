@@ -10,7 +10,7 @@ The game contains the known civilizations from Age of Mythology Extended Edition
  - Mayan
  - Aztec
 
-# Gods Details
+### Gods Details
 Each god, for the different Civilizations has a number of attributes linked to them. Among these attributes are which section of your Civilization that they target, being Offensive, Defensive or Economic capabilities. They all target a Primary and Secondary capability. Gods also have status as to whether they are a Minor or Major Gods.
 
 God powers supplied by gods, comes in three tiers; Aura, Passive and Active. If a god gives an Active god power they will also give other two tiers, and if a god gives a Passive god power they will also give an Aura.
