@@ -1,4 +1,5 @@
 - Game Description
   - [General Overview](https://github.com/andr9528/MythologyWars/wiki/General-Overview)
   - [Weather & Time](https://github.com/andr9528/MythologyWars/wiki/Weather-&-Time)
+  - [Resources](https://github.com/andr9528/MythologyWars/wiki/Resources)
 - Code Explanations
