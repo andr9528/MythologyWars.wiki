@@ -1,0 +1,1 @@
+This Section of the Wiki contains a description of the game. Included in this is the idea for many of the game play aspects.
