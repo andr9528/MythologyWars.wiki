@@ -8,7 +8,6 @@ It is important to protect the temples, as technologies and units are unlocked b
 
 Gods that can be worshiped are split into two types, **Major** and **Minor** gods. From the start of a game the player is able to worship one Major god. After this they need to worship an increasing amount of Minor gods, following the formula below, to allow more worship towards Major ones. The amount needed always round down. 
 
- - Minor Gods Worshiped to allow worshiping the next Major God
-`1,5 * Major Gods Worshiped + 1`
+ - Minor Gods Worshiped to allow worshiping the next Major God --> `1,5 * Major Gods Worshiped + 1`
 
 In Age of Mythology when starting a scenario, the player would chose a Major god, but in this game, the player simply has to chose which civilization they wish to be. 
