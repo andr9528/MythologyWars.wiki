@@ -10,7 +10,7 @@ Civilization all have a version of the generic buildings, but may also have buil
 
 Some Civilization might have a more specialized version of a generic building, with additional properties. Unless specified otherwise, all civilization have all generic buildings. How much each building can be improved by technologies varies from civilization to civilization. 
 
-# Shrine
+#### Shrine
 Shrines are a building that the player can build any number of, which can train unlocked mythological monster, and hold up to two relic.
  
 To build a Shrine a player has to worship at least one god. 
