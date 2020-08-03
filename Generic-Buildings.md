@@ -25,8 +25,8 @@ The Town Center is one of the few buildings that is capable of defending the are
 
  - Health: 3000
  - Range: 20 Meters
- - Arrows Shot: 2 per attack
- - Damage: 12 Piercing per arrow
+ - Arrows Shot: 2 per attack + 1 per garrisoned archer
+ - Damage: 12 Piercing per arrow + 25% of garrisoned archers damage
  - Line of Sight: 30 Meters
  - Hack Armor: 50%
  - Pierce Armor: 95%

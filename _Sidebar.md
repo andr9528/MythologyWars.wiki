@@ -7,6 +7,7 @@
   - [Civilizations](https://github.com/andr9528/MythologyWars/wiki/Civilizations)
     - [Generic Buildings](https://github.com/andr9528/MythologyWars/wiki/Generic-Buildings)
     - [Generic Units](https://github.com/andr9528/MythologyWars/wiki/Generic-Units)
+    - [Generic Researches](https://github.com/andr9528/MythologyWars/wiki/Generic-Researches)
     - [Greek](https://github.com/andr9528/MythologyWars/wiki/Greek)
     - [Egyptian](https://github.com/andr9528/MythologyWars/wiki/Egyptian)
     - [Norse](https://github.com/andr9528/MythologyWars/wiki/Norse)
