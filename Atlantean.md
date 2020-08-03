@@ -1,4 +1,4 @@
-The Atlanteans are unique, in that they do not worship Gods, but instead Titans. Titans are more primordial beings, linked with aspects of creation, rendering their unique upgrades stronger, at the cost of weaker God powers.
+The Atlanteans are unique, in that they do not worship Gods, but instead Titans. Titans are more primordial beings, linked with aspects of creation, rendering their unique upgrades stronger, at the cost of weaker Divine Powers.
 
 The Atlanteans are also capable of upgrading any human unit, to an improved hero version of the original one. To upgrade a unit, the same price as training them along with 5 favor has to be paid. The upgraded unit will receive a number of benefits, compared to the original one, benefits are as follows:
 
@@ -7,30 +7,44 @@ The Atlanteans are also capable of upgrading any human unit, to an improved hero
  - 25% Faster Gather Rate, if applicable.
  - 10% Movement Speed Increase.
  - Bonus Damage vs Mythological Monsters as all other Heroes.
+
 #### Titans
-##### Gaia, Titaness of the Earth
-Gaia is the Titaness of the Earth and Nature, and aids the player worshiping her by improving their economy, while also helping to defend the players city. Gaia is Major Titaness, and supplies the worshiper with an active god power. The Effect of her God Power is as follows:
-
- - Aura: Around Buildings, which are capable of firing arrows at enemies, trees will sprout as if there is a cluster of three trees there. Every minute of game time, spawn a random non-predator at the Temple To Gaia
- - Passive: When a Building is hit with Crush damage, 25% of the times, spawn a cluster (three total) of trees around the attacker.
- - Active: Spawn two clusters (six total) of trees at a targeted location. Trees in a 40 Meter radius will spread 80% faster and grow 40% faster for the next minute of game time.
-
- General Benefits from the Titaness is as follows:
-
- - Focus: Economy / Defensive.
- - Major Titaness.
- - Allow Placement of building on Trees.
- - Removes Penalties from trees in a 200 Meter Radius of the Temple To Gaia.
- - Slows Enemies walking through trees by an additional 20% from trees in a 200 Meter Radius of the Temple To Gaia.
- - Sends Mythological Monsters to other Temples
- - Supplies the worshiper with the Mythological Monster called **Nymph**. Its stats and effects is described in the Units section.
- - Allows Buildings to regenerate one health every two seconds of game time. This can be improved by Gaia's Upgrades.
 
 #### Favor Generation
-The Atlanteans generate Favor by owning Town Centers. Each Town Center generates by default one favor every five seconds of game time. 
-#### Specific Buildings
+The Atlanteans generate Favor by owning Town Centers. Each Town Center generates by default one favor every five seconds of game time. How fast Favor generates per Town Center, scales with amount of Titans worshiped, increasing by 10% additive per worshiped.
 
-#### Specific Researches
+#### Specific Buildings
+##### Manor; Unique House
+The Atlanteans has the unique house called a **Manor**, which provides twice the amount of population as a normal house, along with being harder to destroy, due to its increased health and armor. The Manor can garrison up to 4 Citizen, protecting them from danger, and one ranged human or hero unit yielding 50% of its damage to the Manor. The price of a Manor increase by the same percentage as a house, only it happens every five Manors instead of every ten house. The changes from an ordinary house is as follows:
+
+ - Additional 150% health.
+ - Additional 100% population supplied.
+ - Additional 20% flat Hack Armor.
+ - Additional 50% more Line of Sight
+ - Garrison 4 Citizen.
+ - Garrison 1 ranged human or hero unit.
+ - Damage: 0 + 50% of garrisoned ranged human or hero unit.
+ - Range: 0 + 10 if garrisoning a ranged human or hero unit.
+
+Because of all the benefits the Manor has, it also cost a lot more to build, as reflected in its cost below:
+
+ - Stone: 150
+ - Wood: 90
+ - Gold: 30
+
+##### Town Center; Atlantean Version
+As Atlanteans generate favor by owning Town Centers, their version, is slightly more sturdy compared to others, which is also reflected in them having the most expensive one. Changes to the stats is below, followed by the price to build a Town Center.
+
+ - Additional 10% Hack Armor
+ - Additional 5% Pierce Armor
+ - Additional 5% Crush Armor
+ - Additional 20% Health
+
+Price of the Town Center is as follows:
+ - Food: 100
+ - Wood: 200
+ - Stone 300
+ - Gold: 150
 
 #### Specific Units
 ##### Citizen; Unique Villager
@@ -47,24 +61,4 @@ Training a Citizen Cost:
  - Wood: 50 
  - Population: 1
 
- ##### Nymph; Gaia's Mythological Monster
- Nymphs are a weak but cheap melee Mythological Monsters, who appear as trees to enemies after standing still for two seconds, and remaining still. Because of this camouflage, they can be used to setup ambushes, primarily against enemy villagers.
-
- To Train a Nymph the player has to Worship Gaia.
- Training a Nymph Cost:
-  - Food: 20
-  - Wood 80
-  - Favor: 5
-  - Population: 1
-
-  Stats of a Nymph is as follows:
- - Health: 200
- - Training Time: 10 Seconds
- - Damage: 9 Hack
- - Line of Sight: 12 Meters
- - Movement Speed: 1.25 m/s
- - Movement Type: Walking
- - Hack Armor: 20%
- - Pierce Armor: 50%
- - Crush Armor: 90%
- - Regeneration: 1 health every 5 seconds
+#### Specific Researches

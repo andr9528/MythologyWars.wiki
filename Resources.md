@@ -26,7 +26,7 @@ Berry Bushes are another infinite source of food, as the food in a berry bush sl
 If an Farm is in an area where it is raining, then the rate of gathering food from the farm is increased by 25%
 
 ### Wood
-Wood is gathered by chopping trees. If three trees stand close by one another, they will grow a new one every minute of game time. As such Wood is a Semi-Infinite resource. It is only Semi, because given enough workers, the amount of trees will decline. Some god powers, can alter how fast trees grow, but as a default, it is one tree per three trees tightly grouped together
+Wood is gathered by chopping trees. If three trees stand close by one another, they will grow a new one every minute of game time. As such Wood is a Semi-Infinite resource. It is only Semi, because given enough workers, the amount of trees will decline. Some Divine Powers, can alter how fast trees grow, but as a default, it is one tree per three trees tightly grouped together
 
 Wood is used to build buildings together with stone and sometimes gold and favor. Some amount of wood is also needed to train many types of human soldiers and artillery. The training of mythological monster might also cost wood, but it is uncommon.
 

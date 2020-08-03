@@ -1,0 +1,47 @@
+Primordial Deities:
+ - Achlys
+ - Chaos
+ - Gaia ✓
+ - Ourea
+ - Aether
+ - Chronos
+ - Hemera
+ - Phanes
+ - Aion
+ - Erebus
+ - Moirai
+ - Pontus
+ - Ananke
+ - Eros
+ - Nyx
+ - Tartarus
+ - Thalassa
+ - Uranus
+
+Titan:
+ - Oceanus
+ - Tethys
+ - Hyperion
+ - Theia
+ - Coeus
+ - Phoebe
+ - Cronus
+ - Rhea
+ - Mnemosyne
+ - Themis
+ - Crius
+ - Iapetus
+ - Oceanids
+ - Potamoi
+ - Helios
+ - Selene
+ - Eos
+ - Leto
+ - Asteria
+ - Atlas
+ - Menoetius
+ - Prometheus
+ - Epimetheus
+ - Astraeus
+ - Pallas
+ - Perses

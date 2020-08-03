@@ -2,10 +2,7 @@ Instead of advancing to different ages, the player will have to build **Temples 
 
 Depending on the God worshiped by the temple, different mythological monsters are going to become accessible to the player, to use as part of their army.
 
-The Gods also allow the player to research powerful unique technologies that scales with how many disliked or liked other gods that are worshiped, along with relics stored in the Temple. The Temple can store up to three relics, each providing their benefit along with improving the technologies supplied by the Temples Patron. The effectiveness of the technologies follow the formula below.
-
- - Technologies Effectiveness  
-    `100% + 25% * Liked Other Worshiped Gods - 25% * Disliked Other Worshiped Gods + 25% * Relics Stored in Temple`
+The Gods also allow the player to research powerful unique technologies that scales with how many disliked or liked other gods that are worshiped, along with relics stored in the Temple. The Temple can store up to three relics, each providing their benefit along with improving the technologies supplied by the Temples Patron. The benefits/penalties from liked or disliked other gods, are described with the researches, in the different Civilizations sections.
 
 The Temples also functions as a drop off point for resources gathered by the players villagers, if the god worshiped, is one focused on economics.
 
@@ -32,7 +29,7 @@ As a second way of defending them self, the temples will slowly train an amount,
  - Training Time for Monsters:  
     `120 * (1-0,25) ^ Amount of Relics Stored in Temple`
     
-The third way temples defend them self, is highly dependent on what god the temple is too. Some gods are keen on keeping the players temples and city safe, and will call down their god power to aid in the defense of the temples and city. Some gods will supply extra mythological monster to your other temples from their temple, when they reach their defense capacity. Amount of monsters follow the formula below.
+The third way temples defend them self, is highly dependent on what god the temple is too. Some gods are keen on keeping the players temples and city safe, and will call down their Divine Power to aid in the defense of the temples and city. Some gods will supply extra mythological monster to your other temples from their temple, when they reach their defense capacity. Amount of monsters follow the formula below.
 
  - Amount of Extra Monsters:  
     `2 + 1 * Liked Other Worshiped Gods - 1 *  Disliked Other Worshiped Gods`

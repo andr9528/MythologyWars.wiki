@@ -10,5 +10,5 @@ Civilization all have a version of the generic researches, but may also have res
 
 All researches has to specify which building(s) that they are researched from. Of cause researches also has to specify which areas of the civilization it improves upon. Some researches doesn't have an outright limit as to how many times it can be done, most of these simple has an exponential growth in price along with a declining effectiveness of the research.
 
-Research provided by the gods, can only ever be researched ones, but their active effect, scales with the happiness of the patron suppling the research. The effectiveness of a god supplied research, declines with the health of the **Temple to the Gods**, and as such, repairing the temples are important.
+Research provided by the gods, can only ever be researched ones, but their active effect, scales with the liked/disliked other gods. The effectiveness of a god supplied research, declines with the health of the **Temple to the Gods**, and as such, repairing the temples are important. If a Temples to a God is completely razed, any researches done will have their effects set to inactive, until the temple has been rebuild.
 

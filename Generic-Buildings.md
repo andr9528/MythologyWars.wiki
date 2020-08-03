@@ -29,10 +29,23 @@ The Town Center is one of the few buildings that is capable of defending the are
  - Damage: 12 Piercing per arrow + 25% of garrisoned archers damage
  - Line of Sight: 30 Meters
  - Hack Armor: 50%
- - Pierce Armor: 95%
+ - Pierce Armor: 90%
  - Crush Armor: 10%
 
 Town Centers can garrison up to 20 Villagers inside, protecting them from damage. On top of the Villagers, the town center can also garrison up to four ranged human or hero units, each yielding 25% of their damage to the Town Center, and increasing the arrows shot by one, per unit. Any unit garrisoned in the Town Center is healed one health per five second within the it.
+
+#### House
+Any civilizations main source of population, increasing the capacity by five, per house owned. There is no limit to how many houses that the player owns, however the price increases by 50% of the starting price, for every ten houses build. Stats of a House is as follows:
+
+ - Health: 400
+ - Line of Sight: 8 Meters
+ - Hack Armor: 20%
+ - Pierce Armor: 90%
+ - Crush Armor: 5%
+
+The starting price for building a house is as follows:
+ - Stone: 60
+ - Wood: 40
 
 #### Shrine
 Shrines are a building that the player can build up to three times the amount of worshipped god of. The Shrine can train unlocked mythological monster, and hold up to two relic. The stats of the Shrine is as follows:
