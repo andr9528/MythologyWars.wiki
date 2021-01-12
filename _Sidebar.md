@@ -3,7 +3,7 @@
 - Game Description
   - General
     - [Overview](https://github.com/andr9528/MythologyWars/wiki/Overview)
-    - [World Effects](https://github.com/andr9528/MythologyWars/wiki/World)
+    - [World](https://github.com/andr9528/MythologyWars/wiki/World)
     - [Resources](https://github.com/andr9528/MythologyWars/wiki/Resources)
     - [Civilizations](https://github.com/andr9528/MythologyWars/wiki/Civilizations)
 
