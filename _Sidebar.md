@@ -1,6 +1,7 @@
 # Sidebar
 
 - Game Description
+<<<<<<< HEAD
   - General
     - [Overview](https://github.com/andr9528/MythologyWars/wiki/General/Overview)
     - [World Effects](https://github.com/andr9528/MythologyWars/wiki/General/World)
@@ -27,3 +28,25 @@
     - [Roman](https://github.com/andr9528/MythologyWars/wiki/Civilizations/Roman)
 
 - Code Explanations
+=======
+  - [General Overview](https://github.com/andr9528/MythologyWars/wiki/General-Overview)
+  - [Weather & Time](https://github.com/andr9528/MythologyWars/wiki/Weather-&-Time)
+  - [Damage Types](https://github.com/andr9528/MythologyWars/wiki/Damage-Types)
+  - [Resources](https://github.com/andr9528/MythologyWars/wiki/Resources)
+  - [Temple To The Gods](https://github.com/andr9528/MythologyWars/wiki/Temple-To-The-Gods)
+  - [Generic Buildings](https://github.com/andr9528/MythologyWars/wiki/Generic-Buildings)
+  - [Generic Units](https://github.com/andr9528/MythologyWars/wiki/Generic-Units)
+  - [Generic Researches](https://github.com/andr9528/MythologyWars/wiki/Generic-Researches)
+  - [Deities](https://github.com/andr9528/MythologyWars/wiki/Deities)
+  - [Civilizations](https://github.com/andr9528/MythologyWars/wiki/Civilizations)
+    - [Greek](https://github.com/andr9528/MythologyWars/wiki/Greek)
+    - [Egyptian](https://github.com/andr9528/MythologyWars/wiki/Egyptian)
+    - [Norse](https://github.com/andr9528/MythologyWars/wiki/Norse)
+    - [Atlantean](https://github.com/andr9528/MythologyWars/wiki/Atlantean)
+    - [Chinese](https://github.com/andr9528/MythologyWars/wiki/Chinese)
+    - [Japanese](https://github.com/andr9528/MythologyWars/wiki/Japanese)
+    - [Indian](https://github.com/andr9528/MythologyWars/wiki/Indian)
+    - [Mayan](https://github.com/andr9528/MythologyWars/wiki/Mayan)
+    - [Aztec](https://github.com/andr9528/MythologyWars/wiki/Aztec)
+- Code Explanations
+>>>>>>> 75d5f735c6b4d808dda8bc04a6856d4bf069faf6
