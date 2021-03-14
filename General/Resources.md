@@ -88,9 +88,32 @@ If somehow a player manages to have more units than their cap, they will be pena
 
 ## Favor
 
-The last resource is Favor, which is also the most unique of the resources, as each Civilization has their own way of generating it. As such how it gets produced will be described under each civilization instead of here.
+The last collectable resource is Favor, which is also the most unique of the resources, as each Civilization has their own way of generating it. As such how it gets produced will be described under each civilization instead of here.
 
 How much Favor a player can keep stored isn't infinite, unlike Food, Wood, Stone and Gold. The Favor capacity scales with the amount of Major and Minor Gods worshiped, along with a starting amount. The following equation determines how much Favor can be stored.
 
 - Favor Capacity  
     `100 + 100 * Major Gods Worshiped + 50 * Minor Gods Worshiped`
+
+## Productivity
+
+Each unit, with the capability of constructing, training or gathering, and building, with the capability of researching and training, generates a set amount of Productivity.
+Productivity is measured in how much is generated every one sec of game time, and is generated from units and building, under the limitation above.
+
+If the unit or building is not performing a task, that requires the Productivity at the moment it is generated, it is simply gone.
+
+Productivity is consumed, on generation, when a unit or building is performing a task that uses it.
+Tasks that makes use of Productivity, is not limited too, but does includes the following.
+
+- Gathering Food/Wood/Stone/Gold/Favor
+- Constructing buildings
+- Training Units
+- Researching Improvements
+
+Units and Buildings all have a Baseline Productivity, which then can get, flat and multiplicative modifications, targeting different tasks, to improve it.
+Some examples of this could be as follows.
+
+- +1 Productivity for _Villagers_ when Gathering Wood
+- +15% Productivity for _Villagers_ when Constructing Buildings
+
+Many Improvements and Relics effect the Productivity of units and buildings.
