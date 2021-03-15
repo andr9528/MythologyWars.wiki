@@ -41,6 +41,24 @@ The other tab is a Formations tab, which sets the formation that the unit(s) sho
 The general options tab, includes the following actions, but is not limited to them.
 
 - Kill the Unit
+- Guard Area
+  - Can target units or buildings to Guard.
+  - Attacks enemies that enters the area.
+  - Attacks enemies that attack the guarded unit or building.
+- Patrol
+  - Walks from current position to targeted position, attacking enemies that gets to close.
+- Attack Move
+  - Move to a targeted area, attacking any enemies encountered on the way.
+- Chase Mode
+  - Aggressive
+    - Chase until own death.
+  - Defensive
+    - Chase until loss of Line of Sight on target.
+    - Until moved the units line of sight from the original position.
+      - e.g a unit with a line of sight of 15 meters, will move 15 meters, before returning.
+  - Stand your Ground
+    - Will not chase.
+    - Will attack from the spot, if enemies are in range.
 
 ## Building Action Section
 
@@ -105,3 +123,64 @@ If a research, with un-researched prerequisites is clicked, all the prerequisite
 The Research tree can be pulled out by pressings a control and Tap, and closed again, by doing the same thing.
 
 ## Production Line
+
+Much like the Research tree, this pop-out tap, shows all units that can be trained currently.
+Any units that are missing buildings, research or any other prerequisites, will be greyed out
+
+Training different units can be started from this view, if the necessary buildings exists in the players civilization.
+When a unit is clicked it will be started in a building, prioritizing those with the least amount of utilized Productivity.
+
+If multiple researches are clicked, buildings will try to equalize productivity on each clicked unit. Remember a building can only train one unit at a time.
+If a Shift key is held while clicking a unit to train, 5 will the queued up in the Civilization.
+If a Control key is held while clicking a unit to train, 15 will the queued up in the Civilization.
+
+Any units that queued up from this tab, is split evenly between all buildings capable of building the unit.
+
+Finally the tab contains a "To Arms!" button, which can be toggled on and off.
+While on, any buildings ordered to build units, will use 100% of its productivity to produce the units.
+This is especially useful if under attack, when more units usually is more useful, than researching improvements.
+
+## Time Indicator
+
+The time indicator is located at the top of the screen in the center, and is visualized as a sun, during the day, and an moon, during the night.
+The moon will also show its wax and wane, which effect line of sight.
+
+## Deity Power Wheel
+
+The Deity Power Wheel is arranged in a half circle around the Time Indicator.
+There is 5 slots in the wheel, one for each deity power, from Major deities, that can be worshipped per civilization.
+
+## Selection Pane
+
+Placed to the left of the map.
+Shows a list of the units and/or buildings in the current selection
+
+## Garrison Pane
+
+Placed to the left of the map, while opened.
+Shows a list of the units garrisoned in the selected building.
+
+## Portrait
+
+Placed in the center bottom of the screen.
+Shows an animated image of the currently selected unit or building.
+
+Above the image, is the name of the selected unit.
+Above the name, is the owner of the unit, in smaller text.
+Around the image are statistics about the units.
+On the left it shows the resistances, health, health regeneration, and similar survival stats.
+On the right its shows the damage, range, movement and attack speed, line of sight and approximate accuracy over the past few attacks
+
+If multiple units or buildings are selected, then the statistic shows a average of the selection.
+The unit or building shown in the Portrait can be changed by clicking on the units in the Selection Pane.
+
+## Menu Bar
+
+The menu bar is located in the uber right part of the screen, and contains a handful of useful buttons.
+Among theses buttons are the following. Do note that there might be more buttons, than those listed below.
+
+- Objectives
+- Deck View
+- Diplomacy
+- Trade
+- Game Menu

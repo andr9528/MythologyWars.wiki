@@ -16,7 +16,11 @@ This unit replaces the generic Villager, and is only capable of building farms. 
 
 ### Dwarf; Norse Unique Villager
 
-Unique Villager, only accessible as the Norse, who is better at collecting Stone and Gold, but worse at Food and Wood. Each of the resource gather rates are modified by 25%, in their respective directions. They can only build Farms, just like the Gatherer. They are like their generic part Trained at the Town Center.
+Unique Villager, only accessible as the Norse, who is slightly weaker, but better at collecting Stone and Gold, but worse at Food and Wood. They can only build Farms, just like the Gatherer. They are like their generic part Trained at the Town Center. Stat changes are as follows:
+
+- -25% Productivity when gathering Wood and Food.
+- +25% Productivity when gathering Stone and Gold.
+- -15% Health
 
 Training a Dwarf cost:
 

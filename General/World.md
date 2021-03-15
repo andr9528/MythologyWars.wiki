@@ -24,4 +24,9 @@ Each day ingame, lasts for 24 minutes, with Dusk at 18:00 and Dawn at 6:00. A ga
 The time of day has an effect on units and buildings Line of Sight, reducing it by up to 20% at 21:00 until 03:00, at which point the reduction will decay again.
 The reduction starts to increase at Dusk, and ends its decay at Dawn.
 
+Depending on the phase of the moon, up to another 10% of the line of sight can be lost during the night.
+This means on a moonless night, between 21:00 and 03:00, there is a reduction of line of sight, by 30%.
+
+Ranged units and building, with a range bigger than their line of sight, is limited by their line of sight, when attempting to shoot.
+
 ## Terrain

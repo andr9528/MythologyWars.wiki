@@ -1,4 +1,4 @@
-# Sidebar
+# Mythology Wars Wiki
 
 - Game Description
   - General
@@ -25,5 +25,9 @@
     - [Mayan](https://github.com/andr9528/MythologyWars/wiki/Mayan)
     - [Norse](https://github.com/andr9528/MythologyWars/wiki/Norse)
     - [Roman](https://github.com/andr9528/MythologyWars/wiki/Roman)
+  
+  - Controls
+    - [Scenario HUD](https://github.com/andr9528/MythologyWars/wiki/Scenario-HUD)
+    - [Keyboard Shortcuts](https://github.com/andr9528/MythologyWars/wiki/Keyboard-Shortcuts)
 
 - Code Explanations

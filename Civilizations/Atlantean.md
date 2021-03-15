@@ -28,7 +28,7 @@ General Benefits from the Deity is as follows:
 - Allows Buildings to regenerate 0.5 health per second of game time. This can be further improved by Gaia's Researches.
 - Removes Penalties from trees in a 200 Meter Radius of the Temple To Gaia.
 - Slows Enemies walking through trees by an additional 20% from trees in a 200 Meter Radius of the Temple To Gaia.
-- Supplies the worshiper with the Mythological Monster called **Nymph**. Its stats and effects is described in the Mythological Monster section below.
+- Supplies the worshiper with the Mythological Monster called **Nymph**. Its stats and effects is described in the Mythological Monster section.
 - Sends Mythological Monsters to other Temples
 - Allows researching **Brambles of Gaia**, **Yielding Nature**.
 
@@ -50,8 +50,8 @@ General Benefits from the Deity is as follows:
 
 - Focus: Defensive / Offensive
 - Major Deity
-- Supplies the worshiper with the Mythological Monster called **Hecatoncheires**. Its stats and effects is described in the Mythological Monster section below.
-- Supplies the worshiper with the Building Called **Sky Passage**. Its stats and effects is described in the Deity Building section below.
+- Supplies the worshiper with the Mythological Monster called **Hecatoncheires**. Its stats and effects is described in the Mythological Monster section.
+- Supplies the worshiper with the Building Called **Sky Passage**. Its stats and effects is described in the Deity Building section.
 - Allows researching **Ouranos' Sky**, **Helping Winds**.
 
 Liked Divines include:
@@ -62,7 +62,7 @@ Disliked Divines Include:
 
 ## Favor Generation
 
-The Atlanteans generate Favor by owning Town Centers. Each Town Center generates by default one favor every five seconds of game time. How fast Favor generates per Town Center, scales with amount of Titans worshiped, increasing by 10% additive per worshiped.
+The Atlanteans generate Favor by owning Town Centers. Each Town Center generates by default one favor for every 50 Productivity generated. Productivity towards favor production is increased with the amount of Deities worshiped, increasing by 10% per worshiped.
 
 ## Specific Buildings
 
@@ -84,6 +84,7 @@ Because of all the benefits the Manor has, it also cost a lot more to build, as 
 - Stone: 150
 - Wood: 90
 - Gold: 30
+- Productivity: 200
 
 ### Sky Passage; Ouranos Unique Building
 
@@ -102,6 +103,7 @@ Building a Sky Passage cost:
 - Stone 150
 - Gold: 50
 - Favor: 5
+- Productivity: 150
 
 ### Town Center; Atlantean Version
 
@@ -110,7 +112,7 @@ As Atlanteans generate favor by owning Town Centers, their version, is slightly 
 - Additional 10% Hack Armor
 - Additional 5% Pierce Armor
 - Additional 5% Crush Armor
-- Additional 20% Health
+- Additional 15% Health
 
 Price of the Town Center is as follows:
 
@@ -118,17 +120,17 @@ Price of the Town Center is as follows:
 - Wood: 200
 - Stone 300
 - Gold: 150
+- Productivity: 300
 
 #### Specific Units
 
 ##### Citizen; Unique Villager
 
-The Atlanteans has the unique villager called an **Citizen**. These Citizen does not need to drop off resources at a drop site when collecting, like other villager need to. Citizen are much slower than the normal Villager, and cost quite a bit more to train, they are however faster at most actions that doesn't involve moving around. The differences compared to a normal Villager, is as follows:
+The Atlanteans has the unique villager called an **Citizen**. These Citizen does not need to drop off resources at a drop site when collecting, like other villager need to. Citizen are slower than the normal Villager, and cost quite a bit more to train, they are however faster overall at most actions that doesn't involve moving around. The differences compared to a normal Villager, is as follows:
 
-- 25% Slower Movement Speed.
-- 50% Longer Training Time
-- 50% Faster Global Gather Rate.
-- 50% Faster Building Rate.
+- -25% Movement Speed.
+- -15% Productivity Towards Gather all resources.
+- +40% Productivity Towards Constructing buildings.
 - 100% More Health.
 
 Training a Citizen Cost:
@@ -136,6 +138,7 @@ Training a Citizen Cost:
 - Food: 150
 - Wood: 50
 - Population: 1
+- Productivity: 150
 
 ## Mythological Monster
 
@@ -150,6 +153,7 @@ Training a Nymph Cost:
 - Wood 80
 - Favor: 5
 - Population: 1
+- Productivity: 75
 
 Stats of a Nymph is as follows:
 
@@ -179,6 +183,7 @@ Training a Hecatoncheires Cost:
 - Gold: 400
 - Favor: 40
 - Population: 3
+- Productivity: 250
 
 Stats of a Hecatoncheires is as follows:
 
@@ -198,18 +203,18 @@ Stats of a Hecatoncheires is as follows:
 
 Gaia Forces thick living thorny brambles to grow on all buildings, improving their defensive capabilities.
 
-- Additional 10% health +- 2% per liked/disliked other deity + 4% per stored relic
-- Additional 5% Crush Armor +- 1% per liked/disliked other deity + 2% per stored relic
-- Additional 0.5 health/second regeneration +- 0.1 per liked/disliked other deity + 0.2 per stored relic. Regeneration can never go below 0.
-- Melee pre-mitigation Hack damage dealt to buildings returns 25% +- 5% per liked/disliked other deity + 10% per stored relic to the attacker as Piercing Damage.
+- Additional 10% health +- 1% per liked/disliked other deity + 4% per stored relic
+- Additional 5% Crush Armor +- 0.5% per liked/disliked other deity + 2% per stored relic
+- Additional 0.5 health/second regeneration +- 0.05 per liked/disliked other deity + 0.15 per stored relic. Regeneration can never go below 0.
+- Melee pre-mitigation Hack damage dealt to buildings returns 15% +- 2.5% per liked/disliked other deity + 10% per stored relic to the attacker as Piercing Damage.
 
 ### Yielding Nature; Gaia Unique Research
 
 Gaia cause nature itself to yield to your Villagers attempts to gather resources, improving their gathering rate.
 
 - Trees are felled in one chop, instead of three.
-- Villagers deal more damage to Animals by 50% +- 10% per liked/disliked other deity + 20% per stored relic
-- Villagers gather resources faster from all sources by 25% +- 5% per liked/disliked other deity + 10% per stored relic
+- Villagers deal more damage to Animals by 50% +- 5% per liked/disliked other deity + 10% per stored relic
+- Villagers Productivity towards gathering resources faster from all sources increased by 15% +- 2.5% per liked/disliked other deity + 10% per stored relic
 
 ### Ouranos' Sky; Ouranos Unique Research
 

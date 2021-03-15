@@ -19,14 +19,23 @@ The Progression and Cosmetic system of the game, described below, is inspired by
 
 ## Progression
 
-The game will not allow the players to build temples to just any deity, from the point of buying the game. By playing the game, and doing well, the players will earn **Ichor**, which is used, between scenarious to unlock new deities. New players will start with a selection of deities unlocked for each Civilization in the game, to get started with. From that point they chose which deities to unlock, in the shop.
+The game will not allow the players to build temples to just any deity, from the point of buying the game. By playing the game, and doing well, the players will earn **Ichor**, which is used, between scenarios to unlock new deities. New players will start with a selection of deities unlocked for each Civilization in the game, to get started with. From that point they chose which deities to unlock, in the shop.
 
 Almost all actions performed ingame will also translate into experience, which levels up the player. The levels are mostly for show, but does yield a rewards of some **Ichor** when reached.
 
+If playing with mods enabled, **Ichor** is not given as rewards from any sources. The same goes for Experience. Play the game un-modded, to unlock content, and afterwards enjoy it as much as you want with any mods you like.
+
 ### Cosmetics
 
-Any action performed ingame, will result in the player getting more **Attuned** to the deity affecting the action. Higher Attunement, unlocks more of the deities cosmetic upgrades to units, building or powers that are under the effect of them. Reaching differnet Attunemt milestones will also yield different quantaties of **Ichor**, as another way of rewarding players devotion.
+Any action performed ingame, will result in the player getting more **Attuned** to the deity affecting the action. Higher Attunement, unlocks more of the deities cosmetic upgrades to units, building or powers that are under the effect of them. Reaching different Attunement milestones will also yield different quantities of **Ichor**, as another way of rewarding players devotion.
 
-A deity doesn't neccecarely provide cosmetic upgrades to all things in the civilization. Because of this, between scenarious, the player can and should customize which cosmetics he want to use from which deity, on which building or unit. Only the deity themself can supply cosmetics to their deity powers.
+A deity doesn't necessarily provide cosmetic upgrades to all things in the civilization. Because of this, between scenarios, the player can and should customize which cosmetics he want to use from which deity, on which building or unit. Only the deity themselves can supply cosmetics to their deity powers.
 
-When choseing the cosmetics i can be done one a fine tuned level, selecting a specific texture for each and everything. It can however also be done in sets, choseing deities, and ordering their priority, meaning if two deities provide a texture to the same thing, the texture from the one with the higher priority is used. These two ways of setting up the cosmetics can also be mixed and matches as the player pleases, always prioritiesing the specificly chosen textures.
+When choosing the cosmetics i can be done on a fine tuned level, selecting a specific texture for each and everything. It can however also be done in sets, choosing deities, and ordering their priority, meaning if two deities provide a texture to the same thing, the texture from the one with the higher priority is used. These two ways of setting up the cosmetics can also be mixed and matches as the player pleases, always prioritizing the specifically chosen textures.
+
+### Decks
+
+The player can worship up to 5 Major Deities and 8 Minor Deities while in a scenario.
+Which Deities are accessible in a scenario can be set per Civilization, between scenarios via the civilizations deck.
+A maximum of 7 major and 12 minor deities can be added to a deck, allowing for some flexibility while in a scenario.
+This should incentives player to find and build combos they like, for their playstyle, and increase replayability significantly.
